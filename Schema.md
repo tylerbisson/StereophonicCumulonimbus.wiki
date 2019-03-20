@@ -13,6 +13,7 @@
 * index on `username, unique: true`
 * index on `session_token, unique: true`
 
+
 # `recordings` 
 | column name  | data type | details  | 
 | ------------- | ------------- | ------------- | 
@@ -28,3 +29,19 @@
 
 * `account_id` references `users`
 * index on `account_id`
+
+# `comments` 
+| column name  | data type | details  | 
+| ------------- | ------------- | ------------- | 
+| `id`   | integer  | not null, primary key |
+| `body`  | string | not null  |
+| `user_id`  | string | not null, indexed  |
+| `recording_id`  | string | not null, indexed |
+| `time_in_recording`  | integer | not null |
+| `parent_comment_id` | integer | optional | 
+| `created_at`	  | datetime | not null |
+| `updated_at`	  | datetime | not null |
+
+* `user_id` references `users`
+* `parent_comment_id` references comments
+* index on `user_id, recording_id, parent_comment_id`
