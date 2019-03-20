@@ -1,6 +1,6 @@
 # Database Schema
 
-### `users` 
+## `users` 
 | column name  | data type | details  | 
 | ------------- | ------------- | ------------- | 
 | `id`   | integer  | not null, primary key |
@@ -16,7 +16,7 @@
 * index on `session_token, unique: true`
 
 
-### `recordings` 
+## `recordings` 
 | column name  | data type | details  | 
 | ------------- | ------------- | ------------- | 
 | `id`   | integer  | not null, primary key |
@@ -32,7 +32,7 @@
 * `account_id` references `users`
 * index on `account_id`
 
-### `comments` 
+## `comments` 
 | column name  | data type | details  | 
 | ------------- | ------------- | ------------- | 
 | `id`   | integer  | not null, primary key |
