@@ -10,9 +10,9 @@
 `POST` `/api/users` - creates new user 
 
 ### `session`
-`POST` `/api/session` - log in
+`POST` `/api/session` - logs in
 
-`DELETE` `/api/session` - log out
+`DELETE` `/api/session` - logs out
 
 ### `recordings`
 `GET` `/api/recordings` - returns all recordings
@@ -21,11 +21,11 @@
 
 `POST` `/api/recordings` - creates a recording
 
-`PATCH` `/api/recordings/:id` - edit a chirp
+`PATCH` `/api/recordings/:id` - edits a recording
 
-`DELETE` `/api/recordings/:id` - remove a chirp
+`DELETE` `/api/recordings/:id` - removes a recording
 
 ### `comments`
-`POST` `/api/recordings/:recording_id/comments` - comment on a recording
+`POST` `/api/recordings/:recording_id/comments` - comments on a recording
 
 `DELETE` `/api/recordings/:recording_id/comments` - deletes a comment 
